@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Секреты
+.env
+.env.*
+
+# Данные KB (большие, версионируются отдельно через baseline + change_report)
+knowledge/raw/
+knowledge/raw_*/
+knowledge/raw_new_*/
+knowledge/docs/
+knowledge/docs_new_*/
+knowledge/docs_split/
+knowledge/docs_split_*/
+knowledge/baseline/docs_*/
+knowledge/*.log
+knowledge/*.zip
+knowledge/change_report_*.json
+
+# Метаданные baseline — коммитим (маленькие, важны для истории)
+!knowledge/baseline/metadata.json
+
+# Временные
+*.tmp
+*.bak
+*.swp
