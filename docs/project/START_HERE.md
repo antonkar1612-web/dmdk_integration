@@ -23,7 +23,18 @@
 "Продолжаем проект dmdk_integration. Прочитай по порядку:
 docs/project/START_HERE.md, METHODOLOGY.md, PROJECT.md,
 DECISIONS.md, STATE.md. Скажи, где остановились и что
-следующее по плану в PROJECT.md."
+следующее по плану в PROJECT.md. Если нужен контекст из
+проектных решений — используй flow project_rag в Langflow
+(или читай docs/project/*.md напрямую)."
+
+## RAG-базы проекта
+
+- project_rag (flow 3954a60d-bd47-4452-82c1-233b0c5c6262) — проектные документы
+- dmdk_rag_v5 (flow 47679fe8-966c-4500-a14a-861771be1b75) — документация ГИИС ДМДК
+- architecture_rag (flow efa1ca4d-d1a0-45dd-aa0b-286d8f0e8141) — архитектура AR-v1
+
+При изменении docs/project/*.md запустить:
+    python3 scripts/sync_project_rag.py
 
 ## Правило
 
