@@ -82,6 +82,22 @@ Cron на сервере:
 
 0 * * * * /root/backup_langflow_kb.sh >> /var/log/backup_langflow_kb.log 2>&1
 
+## 3.5. Проектная документация
+
+Все проектные документы в docs/project/:
+
+- START_HERE.md — точка входа для нового чата
+- METHODOLOGY.md — как работаем
+- PROJECT.md — обзор и текущий фокус
+- DECISIONS.md — журнал архитектурных решений
+- AS_IS.md, TO_BE.md — анализ и целевое состояние
+- STACK.md — стек
+- FUNCTIONAL_REQUIREMENTS.md + iterations/ — ФТ по версиям
+- review/queue/ — очередь задач для асинхронной работы
+
+Правило: чат временный, файлы git постоянные. Всё важное
+фиксируется в файлах сразу.
+
 ## 4. Как обновлять документацию ГИИС ДМДК
 
 ### 4.1. На клиенте — поднять туннель
@@ -208,3 +224,4 @@ cd /root/server-services/langflow && docker compose restart langflow
 
 - 2026-12-09 | Первичная фиксация: RAG dmdk_v5 (1365 чанков), architecture_v1, dmdk_rag_v5, architecture_rag, pipeline update_docs.sh, STATE.md | Anton + AI | bd62d66
 - 2026-12-09 | Ускорение RAG: qwen3.5-9b откачен (не поддерживает tool calling), top_k 10->9 (dmdk_v5) / 7 (architecture_v1). Добавлено 157 summary-чанков для методов Send*/Check*/Get* — retrieval теперь поднимает описания методов (было 0-1/5, стало 5/5). Чистка KB (dmdk, dmdk_v3, dmdk_v4, dmdk_new удалены). | Anton + AI | df274d0+
+- 2026-12-09 | Создана проектная документация docs/project/ + методология работы через файлы git. Начало фазы проектирования (As-Is → To-Be → Стек → UI → ФТ). | Anton + AI | 46007e3+
