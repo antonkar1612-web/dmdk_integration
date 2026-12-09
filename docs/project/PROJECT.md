@@ -23,6 +23,12 @@
 7. ТЗ
 8. Разработка
 
+## Архитектурная база
+
+Основные тезисы AR-v1 зафиксированы в ARCHITECTURE_BASELINE.md:
+таблицы хранения (outbox_message, archive, mapping, config, audit,
+checkpoint), категории ошибок A/B/C/D с реакциями, следствия для ФТ.
+
 ## Что уже есть
 
 - AR-v1 (архитектура) — architecture/AR-v1.md, тег v1.0-20261209
