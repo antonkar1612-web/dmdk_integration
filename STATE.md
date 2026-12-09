@@ -31,22 +31,23 @@
 
 ## 2. Knowledge Bases
 
-- dmdk_v5 — 1365 чанков — bge-m3 — 2000/300 — основная документация ГИИС ДМДК (90 файлов)
+- dmdk_v5 — 1523 чанка — bge-m3 — 2000/300 — основная документация ГИИС ДМДК (90 файлов) + 157 summary-чанков методов Send*/Check*/Get*
 - architecture_v1 — 44 чанка — bge-m3 — 2000/300 — архитектура AR-v1 + summary-чанки
 - dmdk_new — 375 чанков — qwen3-embedding-4b — 1000/200 — старая неполная, fallback
 - dmdk, dmdk_v3, dmdk_v4 — мусор, можно удалить
 
 Flows:
 
-- dmdk_rag_v5 (47679fe8-966c-4500-a14a-861771be1b75) — основной RAG по документации, KB=dmdk_v5, top_k=10
-- architecture_rag (efa1ca4d-d1a0-45dd-aa0b-286d8f0e8141) — RAG по архитектуре, KB=architecture_v1, top_k=10
+- dmdk_rag_v5 (47679fe8-966c-4500-a14a-861771be1b75) — основной RAG по документации, KB=dmdk_v5, top_k=9
+- architecture_rag (efa1ca4d-d1a0-45dd-aa0b-286d8f0e8141) — RAG по архитектуре, KB=architecture_v1, top_k=7
 - dmdk_rag (023dda3f-e97f-43d7-b42c-baf03eaf2e79) — pgvector-ingest, не RAG
 - Vector Store RAG, Vector Store RAG (1), Document Q&A, Knowledge — шаблоны, не используются
 
 Модели:
 
-- Chat/Agent: qwen3.6-35b-a3b
+- Chat/Agent: qwen3.6-35b-a3b (qwen3.5-9b не поддерживает tool calling — не использовать)
 - Embeddings: bge-m3 (единственная рабочая через freellmapi)
+- Summary-чанки: 157 маленьких чанков `__summary_<method>__.md` для каждого Send*/Check*/Get* — критично для качества RAG (без них retrieval не поднимает описания методов)
 
 ## 3. Расположение данных
 
@@ -121,6 +122,7 @@ cd /root/server-services/services/dmdk_integration
 
 - Проверить chunks: GET /api/v1/knowledge_bases/dmdk_v5
 - Прогнать 2-3 вопроса через dmdk_rag_v5
+- Если в change_report появились изменённые методы Send*/Check*/Get* — перегенерировать их summary-чанки: python3 scripts/gen_summaries.py
 - git add -A и git commit -m "docs: обновление <дата>"
 - Обновить "Журнал изменений" в этом файле
 
@@ -205,3 +207,4 @@ cd /root/server-services/langflow && docker compose restart langflow
 Формат: YYYY-MM-DD | что | кто | commit
 
 - 2026-12-09 | Первичная фиксация: RAG dmdk_v5 (1365 чанков), architecture_v1, dmdk_rag_v5, architecture_rag, pipeline update_docs.sh, STATE.md | Anton + AI | bd62d66
+- 2026-12-09 | Ускорение RAG: qwen3.5-9b откачен (не поддерживает tool calling), top_k 10->9 (dmdk_v5) / 7 (architecture_v1). Добавлено 157 summary-чанков для методов Send*/Check*/Get* — retrieval теперь поднимает описания методов (было 0-1/5, стало 5/5). Чистка KB (dmdk, dmdk_v3, dmdk_v4, dmdk_new удалены). | Anton + AI | df274d0+
