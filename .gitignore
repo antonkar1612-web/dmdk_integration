@@ -28,3 +28,4 @@ knowledge/change_report_*.json
 *.tmp
 *.bak
 *.swp
+.env.v0

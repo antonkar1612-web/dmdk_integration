@@ -1,0 +1,73 @@
+{
+  "chat_id": "g1efSszLlzE",
+  "web_url": "https://v0.app/chat/g1efSszLlzE",
+  "demo_url": "https://demo-kzmq8vz39z1zz2q2r982.vusercontent.net?__v0_token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..pUuOEHFjoQ_DB0qY.-wvwex8o6B7sbnop74sHTnsCA76mXftsbBFuuRQZyLcdkpjW6Pv5Qa2HnPR5oTXQ5eVRPN98cdkCUb57OAfwzZm5F1-r6WWny8ykCZ2-HSvpedO6piFirjY6m2_lPMsxnsrtCEXbbBaO98Aym9TBnhiOS9foK6X_Wu0P8HTXcSFuXJH2HiyZnj3Sv7sot-UKLrh0OYLwg_lzH0H1f-CnyoL0lPGEj8tY3i4EBv4wBh8hrQDnaNUOFFQW190medMdsR--5z6D0LWqfmxBngNRvPcF83o5No2eTS3IhGNfVA-y4In_r8vDHlG6-AMh0HRhZcUd.jsmPEIbk0YO2_EJEYGugug",
+  "screenshot_url": "https://api.v0.dev/v1/chats/g1efSszLlzE/versions/b_uZ2imz71S1r/screenshot",
+  "version_id": "b_uZ2imz71S1r",
+  "files": [
+    {
+      "name": "app/globals.css",
+      "size": 3453
+    },
+    {
+      "name": "app/layout.tsx",
+      "size": 573
+    },
+    {
+      "name": "components/queue/icons.tsx",
+      "size": 3100
+    },
+    {
+      "name": "lib/requests-data.tsx",
+      "size": 9840
+    },
+    {
+      "name": "package.json",
+      "size": 2292
+    },
+    {
+      "name": "components/queue/topbar.tsx",
+      "size": 2012
+    },
+    {
+      "name": "components/queue/sidebar.tsx",
+      "size": 2693
+    },
+    {
+      "name": "components/queue/status-badge.tsx",
+      "size": 1080
+    },
+    {
+      "name": "components/queue/ui.ts",
+      "size": 1099
+    },
+    {
+      "name": "components/queue/summary-bar.tsx",
+      "size": 1987
+    },
+    {
+      "name": "components/queue/filters.tsx",
+      "size": 3499
+    },
+    {
+      "name": "components/queue/toasts.tsx",
+      "size": 1489
+    },
+    {
+      "name": "components/queue/requests-table.tsx",
+      "size": 7463
+    },
+    {
+      "name": "components/queue/request-drawer.tsx",
+      "size": 8719
+    },
+    {
+      "name": "components/queue/queue-screen.tsx",
+      "size": 8784
+    },
+    {
+      "name": "app/page.tsx",
+      "size": 123
+    }
+  ]
+}

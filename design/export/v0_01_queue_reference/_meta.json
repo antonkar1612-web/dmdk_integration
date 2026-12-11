@@ -1,0 +1,45 @@
+{
+  "chat_id": "eQ9IG65xawi",
+  "web_url": "https://v0.app/chat/eQ9IG65xawi",
+  "demo_url": "https://demo-kzmg2w2xbowxfri0zgaa.vusercontent.net?__v0_token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..OOoNtcCMkGcAZ19d.alrygGPqaLjLqSpx5ydp4agY8QwK8wtDwCFWyRrlRm5YpXCzP8qyOpWlSJnZRSSPLHFxsZatb8E2cCFhuRRZiDzOPjJM8GNA7RqbOH-rg7trEAST1TBFS-hMDp9Fzk7-bAscSGT7goplRqDHIdX92UsdWzEk-1DAIuR7RaaVvcWIb-SuSQRVW8amfphytxIWNgXZd8Ns2TNRCSD1DW9Eyot6bcWQHS_PSuQBPxHBeYBVwPB_QXxI7f04r6VofdG7k7UGRWvjy6ESX0u3lrEAv_VWZOLOy-NfzjX7kWtxSQZ_y2SOKgaksjqz3oSQSRcH8S4Y.B2yiWz2omiumQfXvpnaDaw",
+  "screenshot_url": "https://api.v0.dev/v1/chats/eQ9IG65xawi/versions/b_2lTdVQRjF52/screenshot",
+  "version_id": "b_2lTdVQRjF52",
+  "files": [
+    {
+      "name": "app/globals.css",
+      "size": 5359
+    },
+    {
+      "name": "app/layout.tsx",
+      "size": 577
+    },
+    {
+      "name": "components/queue/topbar.tsx",
+      "size": 1962
+    },
+    {
+      "name": "components/queue/sidebar.tsx",
+      "size": 3031
+    },
+    {
+      "name": "components/queue/filters.tsx",
+      "size": 2435
+    },
+    {
+      "name": "components/queue/queue-table.tsx",
+      "size": 4826
+    },
+    {
+      "name": "components/queue/pagination.tsx",
+      "size": 1768
+    },
+    {
+      "name": "app/page.tsx",
+      "size": 2080
+    },
+    {
+      "name": "package.json",
+      "size": 2292
+    }
+  ]
+}

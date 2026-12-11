@@ -1,0 +1,107 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: #f6f8fa;
+  --foreground: #24292f;
+  --card: #ffffff;
+  --card-foreground: #24292f;
+  --popover: #ffffff;
+  --popover-foreground: #24292f;
+  --primary: #2c7be5;
+  --primary-foreground: #ffffff;
+  --primary-soft: #e6f0fc;
+  --secondary: #f1f3f5;
+  --secondary-foreground: #24292f;
+  --muted: #f1f3f5;
+  --muted-foreground: #5a636d;
+  --accent: #eef2f6;
+  --accent-foreground: #24292f;
+  --destructive: #d9534f;
+  --destructive-foreground: #ffffff;
+  --destructive-soft: #fbe9e8;
+  --border: #e1e4e8;
+  --input: #d0d5db;
+  --ring: #2c7be5;
+  --radius: 0.25rem;
+  --topbar: #1e2a3a;
+  --topbar-foreground: #e6ebf2;
+  --sidebar: #fafbfc;
+  --sidebar-foreground: #24292f;
+  --sidebar-border: #e1e4e8;
+
+  --st-pending: #5a636d;
+  --st-pending-soft: #eceff2;
+  --st-sent: #2c7be5;
+  --st-sent-soft: #e6f0fc;
+  --st-checking: #a76b0a;
+  --st-checking-soft: #fdf1d6;
+  --st-success: #1b8a4b;
+  --st-success-soft: #e1f4e9;
+  --st-failed: #d9534f;
+  --st-failed-soft: #fbe9e8;
+  --st-duplicate: #0e7c86;
+  --st-duplicate-soft: #def2f3;
+  --st-review: #c4561a;
+  --st-review-soft: #fde9dc;
+}
+
+@theme inline {
+  --font-sans: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-destructive-soft: var(--destructive-soft);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-topbar: var(--topbar);
+  --color-topbar-foreground: var(--topbar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-st-pending: var(--st-pending);
+  --color-st-pending-soft: var(--st-pending-soft);
+  --color-st-sent: var(--st-sent);
+  --color-st-sent-soft: var(--st-sent-soft);
+  --color-st-checking: var(--st-checking);
+  --color-st-checking-soft: var(--st-checking-soft);
+  --color-st-success: var(--st-success);
+  --color-st-success-soft: var(--st-success-soft);
+  --color-st-failed: var(--st-failed);
+  --color-st-failed-soft: var(--st-failed-soft);
+  --color-st-duplicate: var(--st-duplicate);
+  --color-st-duplicate-soft: var(--st-duplicate-soft);
+  --color-st-review: var(--st-review);
+  --color-st-review-soft: var(--st-review-soft);
+  --radius-sm: calc(var(--radius) - 1px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground text-[13px];
+  }
+}
