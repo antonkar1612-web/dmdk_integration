@@ -43,7 +43,7 @@ Flows:
 - dmdk_rag_v5 (47679fe8-966c-4500-a14a-861771be1b75) — основной RAG по документации, KB=dmdk_v5, top_k=9
 - architecture_rag (efa1ca4d-d1a0-45dd-aa0b-286d8f0e8141) — RAG по архитектуре, KB=architecture_v1, top_k=7
 - project_rag (3954a60d-bd47-4452-82c1-233b0c5c6262) — RAG по проектной документации, KB=project_v1, top_k=7
-- procedures_rag — RAG по процедурам ТП ГИИС, KB=procedures_kb_v1, top_k=7
+- procedures_rag (368df445-7323-44d6-be63-4c2a35f5762f) — RAG по процедурам ТП ГИИС, KB=procedures_kb_v1, top_k=7
 - dmdk_rag (023dda3f-e97f-43d7-b42c-baf03eaf2e79) — pgvector-ingest, не RAG
 - Vector Store RAG, Vector Store RAG (1), Document Q&A, Knowledge — шаблоны, не используются
 
