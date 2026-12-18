@@ -49,8 +49,10 @@ Flows:
 
 Модели:
 
-- Chat/Agent: qwen3.6-35b-a3b (qwen3.5-9b не поддерживает tool calling — не использовать)
-- Embeddings: bge-m3 (единственная рабочая через freellmapi)
+- Chat/Agent: qwen/qwen3.6-27b:free (через xKiro; NeuralDeep и OVH отключены — лимиты/недоступны)
+- Embeddings: bge-m3 через Cloudflare (ключ id=11, модель @cf/baai/bge-m3)
+- Провайдеры (активные): xKiro (id=13, qwen/qwen3.6-27b:free), routerai.ru (id=14), Cloudflare (id=11, bge-m3), aihorde (id=1), aisense (id=2), halx (id=3), keenable (id=4), kilo (id=5), parallel (id=7)
+- Отключены/недоступны: NeuralDeep (id=9, таймаут), OVH (id=6, лимит)
 - Summary-чанки: 157 маленьких чанков `__summary_<method>__.md` для каждого Send*/Check*/Get* — критично для качества RAG (без них retrieval не поднимает описания методов)
 
 ## 3. Расположение данных
