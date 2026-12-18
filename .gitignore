@@ -29,3 +29,7 @@ knowledge/change_report_*.json
 *.bak
 *.swp
 .env.v0
+
+# knowledge_input: сырые материалы от пользователя (большие)
+knowledge_input/*/raw/
+knowledge_input/*/media/

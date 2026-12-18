@@ -114,6 +114,52 @@ def cmd_send(chat_id, message):
     return 0
 
 
+
+def cmd_create_project(name, description=None):
+    """Создаёт проект в v0."""
+    payload = {"name": name}
+    if description:
+        payload["description"] = description
+    print(f"=== Создание проекта v0: {name!r} ===")
+    r = api("POST", "/projects", payload, timeout=60)
+    if r is None:
+        return 1
+    print(f"HTTP {r.status_code}")
+    if r.status_code not in (200, 201):
+        print(f"ОШИБКА: {r.text[:300]}")
+        return 1
+    data = r.json()
+    pid = data.get("id")
+    print(f"Project ID: {pid}")
+    with open("/tmp/v0_project_id.txt", "w") as f:
+        f.write(pid or "")
+    return 0
+
+
+def cmd_assign_project(project_id, chat_id):
+    """Привязывает чат к проекту."""
+    print(f"=== Привязка чата {chat_id} к проекту {project_id} ===")
+    r = api("POST", f"/projects/{project_id}/chats/{chat_id}", timeout=60)
+    if r is None:
+        return 1
+    print(f"HTTP {r.status_code}")
+    if r.status_code not in (200, 201, 204):
+        print(f"ОШИБКА: {r.text[:300]}")
+        return 1
+    print("OK: чат привязан к проекту")
+    return 0
+
+
+def cmd_get_project_by_chat(chat_id):
+    """Получает проект по chat_id."""
+    print(f"=== Проект для чата {chat_id} ===")
+    r = api("GET", f"/chats/{chat_id}/project", timeout=15)
+    if r is None:
+        return 1
+    print(f"HTTP {r.status_code}")
+    print(f"Ответ: {r.text[:500]}")
+    return 0
+
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Команды: ping | create 'промпт' | create-file <путь> | send <chat_id> 'сообщение'")
@@ -138,6 +184,22 @@ if __name__ == "__main__":
             print("Usage: send <chat_id> 'сообщение'")
             sys.exit(1)
         sys.exit(cmd_send(sys.argv[2], sys.argv[3]))
+    elif cmd == "create-project":
+        if len(sys.argv) < 3:
+            print("Usage: create-project <name> [description]")
+            sys.exit(1)
+        desc = sys.argv[3] if len(sys.argv) > 3 else None
+        sys.exit(cmd_create_project(sys.argv[2], desc))
+    elif cmd == "assign-project":
+        if len(sys.argv) < 4:
+            print("Usage: assign-project <project_id> <chat_id>")
+            sys.exit(1)
+        sys.exit(cmd_assign_project(sys.argv[2], sys.argv[3]))
+    elif cmd == "get-project-by-chat":
+        if len(sys.argv) < 3:
+            print("Usage: get-project-by-chat <chat_id>")
+            sys.exit(1)
+        sys.exit(cmd_get_project_by_chat(sys.argv[2]))
     else:
         print(f"Неизвестная команда: {cmd}")
         sys.exit(1)
