@@ -1,0 +1,60 @@
+{
+  "chat_id": "OeUs6SOGbG3",
+  "web_url": "https://v0.app/chat/OeUs6SOGbG3",
+  "demo_url": "https://demo-kzmgyxmlx61glchvgymd.vusercontent.net?__v0_token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..Tmi17yOE0LR3Xwoz.tOq3gNqEP6pZFd974Gzh2vqL0OeeuSD6OomCHOoqSPou9vW0c0jVMqWtjKqpr9zTJ2u3ZgBIM3XLsahJFoNXCFf62Bc8h5SuzS8V9TmR3HwgRAQ9Prmj5lt8Jhkf_nk4hydvHqDIiOwdQvBFwSOW9ExEOGgqGMS5s6M2K4zIqbWCyRc-9g-2g343ipFXvLXZ0M37Ehs16RxclghVtY6pNc2Iv06RiGbAHrySU6VfXbftNAB0sy14Tc-L1lt1Dv1wmwI2SqdV4g_coWmTz-Cuppyqw8IEerS9zVg1xp-U-0zZGg0OaESAEBuTrj97yyd1b4Fp.SUTb0ryQTCfzOH-FWTiIfQ&__v0_vercel_project_id=prj_UM6pH0lVxxQcjz8MK9jCE9hx6stT",
+  "version_id": "b_8HemmHnxovE",
+  "files": [
+    {
+      "name": ".gitignore",
+      "size": 314
+    },
+    {
+      "name": "app/globals.css",
+      "size": 5482
+    },
+    {
+      "name": "app/layout.tsx",
+      "size": 1078
+    },
+    {
+      "name": "app/page.tsx",
+      "size": 590
+    },
+    {
+      "name": "components/ui/button.tsx",
+      "size": 3198
+    },
+    {
+      "name": "components.json",
+      "size": 428
+    },
+    {
+      "name": "lib/utils.ts",
+      "size": 166
+    },
+    {
+      "name": "next.config.mjs",
+      "size": 181
+    },
+    {
+      "name": "package.json",
+      "size": 780
+    },
+    {
+      "name": "pnpm-lock.yaml",
+      "size": 112408
+    },
+    {
+      "name": "pnpm-workspace.yaml",
+      "size": 67
+    },
+    {
+      "name": "postcss.config.mjs",
+      "size": 144
+    },
+    {
+      "name": "tsconfig.json",
+      "size": 647
+    }
+  ]
+}

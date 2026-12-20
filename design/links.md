@@ -49,6 +49,8 @@
 ## Экран 02: Карточка запроса — НОВЫЙ (в проекте dmdk-ui, 21.12)
 - **Chat ID:** OeUs6SOGbG3
 - **Web URL:** https://v0.app/chat/OeUs6SOGbG3
+- **Demo:** https://demo-kzmgyxmlx61glchvgymd.vusercontent.net?__v0_token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..Tmi17yOE0LR3Xwoz.tOq3gNqEP6pZFd974Gzh2vqL0OeeuSD6OomCHOoqSPou9vW0c0jVMqWtjKqpr9zTJ2u3ZgBIM3XLsahJFoNXCFf62Bc8h5SuzS8V9TmR3HwgRAQ9Prmj5lt8Jhkf_nk4hydvHqDIiOwdQvBFwSOW9ExEOGgqGMS5s6M2K4zIqbWCyRc-9g-2g343ipFXvLXZ0M37Ehs16RxclghVtY6pNc2Iv06RiGbAHrySU6VfXbftNAB0sy14Tc-L1lt1Dv1wmwI2SqdV4g_coWmTz-Cuppyqw8IEerS9zVg1xp-U-0zZGg0OaESAEBuTrj97yyd1b4Fp.SUTb0ryQTCfzOH-FWTiIfQ&__v0_vercel_project_id=prj_UM6pH0lVxxQcjz8MK9jCE9hx6stT
+- **Код:** design/export/v0_02_request_card/ (13 файлов)
 - **Проект (UI v0):** dmdk-ui
 - **Статус:** активен, в проекте dmdk-ui
 
